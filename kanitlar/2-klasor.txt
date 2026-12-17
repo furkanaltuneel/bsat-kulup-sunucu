@@ -1,0 +1,2 @@
+drwxrwxr-x 2 furkanaltuneel kulup 4096 Dec 17 19:12 /srv/kulup
+kulup:x:1001:furkanaltuneel

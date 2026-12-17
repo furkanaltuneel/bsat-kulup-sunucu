@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 furkanaltuneel furkanaltuneel 424 Dec 17 19:57 kulup-2026-12-17.tar.gz
+srv/kulup/
+srv/kulup/index.html

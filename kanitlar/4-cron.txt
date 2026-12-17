@@ -1,0 +1,2 @@
+*/5 * * * * /home/furkanaltuneel/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 furkanaltuneel furkanaltuneel 493 Dec 17 19:53 duyuru.sh

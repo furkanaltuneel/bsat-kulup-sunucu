@@ -1,0 +1,7 @@
+Dec 17 19:15:09 DESKTOP-2RQFRU9 systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 17 19:15:09 DESKTOP-2RQFRU9 systemd[1]: nginx.service: Deactivated successfully.
+Dec 17 19:15:09 DESKTOP-2RQFRU9 systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 17 19:15:09 DESKTOP-2RQFRU9 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 17 19:15:10 DESKTOP-2RQFRU9 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [17/Dec/2026:19:15:54 +0300] "HEAD / HTTP/1.1" 403 0 "-" "curl/8.18.0"
+::1 - - [17/Dec/2026:19:55:17 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
